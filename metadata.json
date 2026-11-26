@@ -1,0 +1,6 @@
+{
+  "name": "Smart Entry Management System",
+  "description": "A modern college campus Smart Entry Management System for student, staff, visitor, and gate entry/exit tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
